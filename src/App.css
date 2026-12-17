@@ -1,0 +1,165 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: white;
+  padding: 18px 5%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.top-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  color: #e23744;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.header-text h3 {
+  font-size: 18px;
+}
+
+.header-text p {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 8px 0;
+}
+
+.nav-btn {
+  min-width: 90px;
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.nav-btn img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  color: #e23744;
+  background: #fff0f1;
+}
+
+.main-content {
+  flex: 1;
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  padding: 25px 20px;
+}
+
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 40px;
+}
+
+.footer h2 {
+  color: #e23744;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color: #ccc;
+  margin: 7px;
+}
+
+.orders-page,
+.cart-page {
+  min-height: 400px;
+}
+
+.order-card,
+.empty-orders {
+  background: white;
+  padding: 22px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.order-success {
+  color: #168a45;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    padding: 12px;
+  }
+
+  .top-header {
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 30px;
+  }
+
+  .navbar {
+    gap: 5px;
+  }
+
+  .nav-btn {
+    min-width: 75px;
+    font-size: 11px;
+  }
+
+  .nav-btn img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .main-content {
+    padding: 15px 10px;
+  }
+}
